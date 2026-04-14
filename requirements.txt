@@ -1,0 +1,8 @@
+termcolor
+pycurl
+matplotlib
+numpy
+requests
+pandas
+openpyxl
+xlsxwriter
